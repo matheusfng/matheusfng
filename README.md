@@ -1,76 +1,36 @@
 # Matheus Fachini Nascimento
 
-**Physician | Adult ICU | Clinical Research | Health AI**  
-Valinhos, São Paulo, Brazil · CRM-SP 195.960 · CRM-RO 4.175
+**Physician (adult ICU) | CMO, FNG Medical | Health AI and software for clinical workflow**  
+Valinhos, São Paulo, Brazil · CRM-SP 195.960
 
-I am a Brazilian physician with more than a decade of clinical practice in adult intensive care, emergency medicine, high-acuity inpatient care and aeromedical transport. My background also includes clinical research and service as a Second Lieutenant Physician and Squadron Physician in the Brazilian Air Force.
+I am a Brazilian physician with more than a decade in adult intensive care, emergency medicine and aeromedical transport. I served as a Second Lieutenant Physician in the Brazilian Air Force. I also write code: I build small tools that cut repetitive work for ICU teams.
 
-As Founder and CMO of FNG Medical, I work on early-stage AI applications and software for healthcare, connecting clinical practice with structured documentation, workflow design and patient safety.
+[LinkedIn](https://www.linkedin.com/in/matheus-fachini-nascimento-420244a4/) · [Curriculum vitae (EN, PDF)](https://github.com/matheusfng/curriculum-vitae) · [Lattes](http://lattes.cnpq.br/6473063707304752) · [ORCID](https://orcid.org/0009-0009-5923-0488)
 
-[LinkedIn](https://www.linkedin.com/in/matheus-fachini-nascimento-420244a4/) · [Curriculum vitae - English PDF](https://github.com/matheusfng/curriculum-vitae/blob/main/1-Matheus_Fachini_Nascimento_CV_EN.pdf)
+## What I do
+- **Clinical:** adult ICU physician in Campinas-area hospitals (Samaritano, PUC-Campinas and others), 24h and 12h shifts.
+- **FNG Medical (CMO, part-time):** research and development of AI applications and software for healthcare.
+- **Clinical research:** sub-investigator at IPECC, Campinas (2019-2025).
 
-## Clinical practice
+## What I am building
+Projects in development. None is a released product or a validated clinical system.
+- **PCR-PRO:** support for cardiac arrest care.
+- **Plantonário:** shift management.
+- **Bed regulation:** workflow for bed regulation and transfers.
+- **Smart ICU:** structured ICU documentation and handoffs.
+- **Exam automation:** reading and organizing lab and imaging results.
+- **AI-assisted notes:** drafts for daily progress notes and shift handover, always reviewed by the physician.
 
-- **Hospital Samaritano Campinas** · Adult ICU Physician · 2018-present
-- **PUC-Campinas University Hospital** · Adult ICU Physician, ICU 1 · 2025-present
-- **Hospital Santa Ignês, Paulínia** · Adult ICU Physician · 2026-present
+Stack: React/Next.js, TypeScript, FastAPI, Supabase, Linux VPS, AI agents.  
+Code lives in private repositories for now. No patient data is ever stored here.
 
-My clinical work includes care of critically ill adults, daily reassessment, review of imaging and laboratory trends, organ-support monitoring, multidisciplinary care and continuity-of-care documentation.
+## Education and AI training
+- Postgraduate (lato sensu) in Adult Intensive Care Medicine, Faculdade Terzius (2025)
+- MD, FACIMED (2014)
+- PROFEPI / Ministry of Health: Introduction to AI for Predictions in Health and Environmental Surveillance, 40h (Nov 2026)
+- SEIDIGI/UFMA: AI in Health, course 1
+- Google Skills: Introduction to Generative AI, Introduction to LLMs, Responsible AI, MLOps for Generative AI
+- In progress: FGV Introduction to Data Science; USP/Esalq (MBX) AI, LGPD and Compliance
 
-## Healthcare AI and FNG Medical
-
-**Founder and CMO · FNG Medical · March 2025-present · Part-time**
-
-Research and development of early-stage healthcare AI applications and software, with areas of work including:
-
-- Structured ICU documentation and clinical handoffs
-- Medical task automation
-- Bed regulation and inter-hospital transfer workflows
-- Knowledge synthesis, protocol development and decision support
-
-My focus is clinical accuracy, patient safety and traceability. These are areas of work, not claims of publicly released products or validated clinical systems.
-
-## Clinical research
-
-**Clinical Research Sub-Investigator · IPECC, Campinas · 2019-2024**
-
-Participation in clinical studies, protocol-based documentation, participant follow-up and coordination with research teams.
-
-## Brazilian Air Force
-
-**Second Lieutenant Physician · Squadron Physician**
-
-At Porto Velho Air Base, Rondônia, my work included operational medical care, clinical assessment and preparation of patients for aeromedical transport, with an emphasis on planning, risk management and patient safety.
-
-## Previous clinical experience
-
-| Institution | Role | Period |
-| --- | --- | --- |
-| Santa Casa de Campinas | ICU Physician, on-call | 2019-2025 |
-| Hospital São Luiz Campinas | ICU Physician | 2023-2025 |
-| Hospital Vera Cruz | Adult ICU Physician | 2021-2025 |
-| Beneficência Portuguesa de Campinas | ICU Physician | 2018-2023 |
-| Hospital Regional de Cacoal, SESAU-RO | ICU Physician, Public Health Service | 2015-2018 |
-
-## Education
-
-- **Faculdade Terzius** · Lato sensu postgraduate program in Adult Intensive Care Medicine · 486 hours · June 2023-May 2024; completion certificate issued August 2025
-- **FACIMED** · Medical Degree · 2009-2014
-
-## Selected training
-
-- ATLS · American College of Surgeons · 2025; card valid through July 2029
-- VENTILEM, USEM and PROCEM MED · Terzius · June 2025; 10 hours each
-- POCUS Expert · Fundação Roberto Rocha Brito · 2021; 40 hours
-- Aeromedical Transport · Instituto de Pesquisa e Educação em Saúde de São Paulo · 2016; 45 hours
-- ACLS Provider · June 2023; card expired in June 2025
-
-## Medical domain and AI evaluation
-
-I am interested in medical domain and clinical AI evaluation work involving clinical reasoning, evidence synthesis, guideline interpretation, chart review and medical response assessment for accuracy, relevance, completeness and safety.
-
-## Languages
-
-- Portuguese: native
-- English: fair reading and comprehension; basic speaking and writing, with fluency in development
-- Spanish: fair comprehension; basic speaking and writing
+## Interests
+Practical AI that removes friction from the ICU without taking clinical judgment away from the physician: documentation, safety, traceability.
