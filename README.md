@@ -22,7 +22,7 @@ Early-stage experiments, not released products or validated clinical systems. No
 | --- | --- |
 | [Plantonário Labs AI](https://github.com/matheusfng/plantonario-labs-ai) | De-identifies patient identifiers and organizes ICU lab and imaging text into a clean shift note |
 | [MedCalc Pro](https://github.com/matheusfng/medcalc-pro-utics) | Bilingual PT/EN ICU risk score calculators: SAPS 3, GRACE, HEART |
-| [ACLS Timer Pro](https://github.com/matheusfng/code-red-companion) | Cardiac arrest care support: ACLS timers and drug doses |
+| [ACLS Timer Pro](https://github.com/matheusfng/code-red-acls) | Cardiac arrest care support: ACLS timers and drug doses |
 | [OnCall Pro](https://github.com/matheusfng/oncall-pro) | Shift and income manager for physicians who work on-call shifts |
 | [openmed](https://github.com/matheusfng/openmed) | Local-first healthcare AI: clinical NER and PII de-identification (Apache-2.0 SDK) |
 
